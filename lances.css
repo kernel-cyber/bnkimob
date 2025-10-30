@@ -1,0 +1,87 @@
+body {
+    font-family: Arial, sans-serif;
+    background-color: #f0f2f5;
+    margin: 0;
+    padding: 0;
+}
+
+header {
+    background-color: #2196F3;
+    color: white;
+    padding: 15px;
+    text-align: center;
+    font-size: 24px;
+}
+
+.container {
+    max-width: 700px;
+    margin: 30px auto;
+    padding: 20px;
+    background: #fff;
+    border-radius: 8px;
+    box-shadow: 0 0 10px rgba(0,0,0,0.1);
+}
+
+#lances_area {
+    margin-bottom: 20px;
+}
+
+#lances_area ul {
+    list-style: none;
+    padding: 0;
+}
+
+#lances_area ul li {
+    background: #e0e0e0;
+    margin-bottom: 8px;
+    padding: 10px;
+    border-radius: 4px;
+}
+
+#acao_jogador {
+    display: flex;
+    flex-direction: column;
+}
+
+#acao_jogador input[type="number"] {
+    padding: 10px;
+    margin-bottom: 10px;
+    border: 1px solid #ccc;
+    border-radius: 5px;
+    font-size: 16px;
+}
+
+#acao_jogador button {
+    padding: 10px;
+    margin-bottom: 10px;
+    background-color: #4CAF50;
+    color: white;
+    font-size: 16px;
+    border: none;
+    border-radius: 5px;
+    cursor: pointer;
+    transition: background 0.3s ease;
+}
+
+#acao_jogador button:hover {
+    background-color: #45a049;
+}
+
+#sugestao_lance {
+    margin-bottom: 15px;
+    color: #555;
+    font-weight: bold;
+}
+
+#timer {
+    font-weight: bold;
+    color: #d32f2f;
+    margin-top: 10px;
+}
+
+#mensagem {
+    margin-top: 15px;
+    text-align: center;
+    font-weight: bold;
+    color: #333;
+}
